@@ -1,3 +1,4 @@
+![](figures/banner.png)
 # Homology-aware validation of amyloid hexapeptide prediction
 
 Short peptide segments, not whole proteins, nucleate the amyloid fibrils found in
